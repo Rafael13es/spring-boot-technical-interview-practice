@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-TechnicalInterviewApplication<technical-interview>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.prodapt.technical_interview.TechnicalInterviewApplication",
+            "projectName": "technical-interview",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
